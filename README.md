@@ -11,7 +11,7 @@ Bytehonor 前端共享能力演示站（Vue 3 + Vite + Tailwind CSS 4），用�
 ## 环境要求
 
 - Node.js 20.19+ / 22.12+
-- 已配置好 Nexus npm hosted 仓库（`@bytehonor` scope）
+- 已配置好 Nexus npm hosted 仓库（`@bytehonor` scope，地址见 `.npmrc.example`）
 
 ## 本地开发
 
@@ -23,7 +23,7 @@ npm run typecheck
 npm run build
 ```
 
-> Nexus 尚未配置前：可用 `npm pack` 打出 `web-ui` / `web-core` 的 tarball，临时将 `package.json` 中的依赖指向本地 tarball 做本地验证，验证后恢复为 `^0.1.0`。等私服就绪后再执行 `npm install` 生成并提交 `package-lock.json`。
+> `package-lock.json` 已基于私服地址生成并提交；如私服地址变化需要重新生成。
 
 ## 目录结构
 
