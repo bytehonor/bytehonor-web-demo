@@ -1,0 +1,27 @@
+{
+  "name": "bytehonor-web-demo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "@bytehonor/web-core": "^0.1.0",
+    "@bytehonor/web-ui": "^0.1.0",
+    "element-plus": "^2.14.10",
+    "vue": "^3.5.48"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-vue": "^6.1.2",
+    "tailwindcss": "^4.3.5",
+    "typescript": "~5.9.3",
+    "vite": "^8.4.6",
+    "vue-tsc": "^3.4.5",
+    "@types/node": "^26.6.12"
+  }
+}
