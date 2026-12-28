@@ -29,7 +29,7 @@
         <div class="text-xs font-medium text-slate-500">签名工具（createSecret）</div>
         <div class="space-y-1 break-all font-mono text-xs text-slate-500">
           <div>terminal：{{ secret.terminal() }}</div>
-          <div>sign('/sms/asset/list?x=1', 1700000000000, 'demo-token')：{{ signed }}</div>
+          <div>sign('/shs/asset/list?x=1', 1700000000000, 'demo-token')：{{ signed }}</div>
           <div>temp(1700000000000)：{{ tempToken }}</div>
         </div>
         <pre class="overflow-x-auto rounded-lg bg-slate-900 p-3 text-left text-xs leading-5 text-slate-100"><code>import { createRequest, createSecret } from '@bytehonor/web-core'
@@ -41,7 +41,7 @@ const request = createRequest({
   onUnauthorized: () =&gt; router.push({ name: 'error', query: { code: 'expired' } }),
 })
 
-const list = await request.get('/sms/asset/list')</code></pre>
+const list = await request.get('/shs/asset/list')</code></pre>
       </div>
     </div>
 
@@ -80,6 +80,6 @@ function clearCookie() {
 }
 
 const secret = createSecret({ terminal: 'demo' })
-const signed = secret.sign('/sms/asset/list?x=1', 1700000000000, 'demo-token')
+const signed = secret.sign('/shs/asset/list?x=1', 1700000000000, 'demo-token')
 const tempToken = secret.temp(1700000000000)
 </script>
